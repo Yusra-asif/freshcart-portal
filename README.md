@@ -34,5 +34,5 @@ Gives customers a public home page where they can:
 No build tools needed.
 
 ```bash
-git clone https://github.com/<your-username>/freshcart portal.git
-cd freshcart portal
+git clone https://github.com/<Yusra-asif>/freshcart-portal.git
+cd freshcart-portal
