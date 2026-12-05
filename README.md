@@ -1,4 +1,4 @@
-# FreshCart Portal
+# FreshCart Portal..
 
 A customer self-service portal for **FreshCart Grocers**, an organic grocery store.
 Built by an Ezitech intern using generated sample data — nothing in this repo connects
