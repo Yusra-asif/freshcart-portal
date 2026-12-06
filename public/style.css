@@ -456,3 +456,15 @@ code {
   .how { padding: 88px 0; }
   .contact { padding: 88px 0 96px; }
 }
+
+/* Form Styles */
+.form-group { margin-bottom: 15px; text-align: left; }
+.form-group label { display: block; font-weight: 600; margin-bottom: 5px; color: #1b5e20; }
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-family: inherit;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+  outline: none; border-color: #2e7d32;
+}
+.error { color: #d32f2f; font-size: 0.85rem; display: block; margin-top: 4px; }
+.input-error { border-color: #d32f2f !important; }

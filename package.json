@@ -1,0 +1,29 @@
+{
+  "name": "freshcart-portal",
+  "version": "1.0.0",
+  "description": "A customer self-service portal for **FreshCart Grocers**, an organic grocery store.\r Built by an Ezitech intern using generated sample data — nothing in this repo connects\r to a real store, customer, or live production system.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yusra-asif/freshcart-portal.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Yusra-asif/freshcart-portal/issues"
+  },
+  "homepage": "https://github.com/Yusra-asif/freshcart-portal#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

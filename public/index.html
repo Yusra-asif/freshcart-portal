@@ -132,11 +132,62 @@
           </article>
         </div>
 
-        <div class="contact-cta">
-          <p>Ready to skip the wait?</p>
-          <a href="#how" class="btn btn-primary">Send a request now</a>
-        </div>
+        <section id="request-form" class="how" style="background: #fff;">
+  <div class="container">
+    <h2>Submit a Request</h2>
+    <form id="supportForm" enctype="multipart/form-data">
+      <div class="form-group">
+        <label>Request Type</label>
+        <select name="type" id="type">
+          <option value="">-- Select --</option>
+          <option value="Delivery Issue">Delivery Issue</option>
+          <option value="Refund Request">Refund Request</option>
+          <option value="Missing Item">Missing Item</option>
+        </select>
+        <span class="error" id="err-type"></span>
       </div>
+      
+      <div class="form-group">
+        <label>Description</label>
+        <textarea name="description" id="description" rows="4"></textarea>
+        <span class="error" id="err-description"></span>
+      </div>
+      
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" name="name" id="name">
+        <span class="error" id="err-name"></span>
+      </div>
+      
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" name="email" id="email">
+        <span class="error" id="err-email"></span>
+      </div>
+      
+      <div class="form-group">
+        <label>Phone</label>
+        <input type="tel" name="phone" id="phone">
+        <span class="error" id="err-phone"></span>
+      </div>
+      
+      <div class="form-group">
+        <label>Photo of the Issue (JPEG/PNG, max 5MB)</label>
+        <input type="file" name="photo" id="photo" accept="image/jpeg, image/png">
+        <span class="error" id="err-photo"></span>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+    </form>
+
+    <!-- Thank you panel (hidden by default) -->
+    <div id="successPanel" style="display: none; text-align: center; padding: 20px; background: #e8f5e9; border-radius: 8px;">
+      <h3 style="color: #2e7d32;">Thank you!</h3>
+      <p>Your request has been saved. Your reference number is:</p>
+      <h2 id="refNumber" style="color: #1b5e20; font-size: 2rem;"></h2>
+    </div>
+  </div>
+</section>
     </section>
 
   </main>

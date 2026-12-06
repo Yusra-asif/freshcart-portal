@@ -1,4 +1,4 @@
-# FreshCart Portal..
+# FreshCart Portal
 
 A customer self-service portal for **FreshCart Grocers**, an organic grocery store.
 Built by an Ezitech intern using generated sample data — nothing in this repo connects
@@ -36,3 +36,27 @@ No build tools needed.
 ```bash
 git clone https://github.com/<Yusra-asif>/freshcart-portal.git
 cd freshcart-portal
+
+## Task 2: Request Form & Database
+### Database Record Fields
+- **id**: Auto-incrementing primary key
+- **reference**: String (e.g., FC-2026-X8B9)
+- **type**: String (Delivery, Refund, etc.)
+- **description**: Text
+- **name**: String
+- **email**: String
+- **phone**: String
+- **photo**: String (filename of the uploaded image)
+- **status**: String (defaults to "Pending")
+- **created_at**: Timestamp
+
+### Validation Rules
+- **Type**: Required, must be one of the allowed options.
+- **Description**: Required, between 10 and 500 characters.
+- **Name**: Required, min 2 characters.
+- **Email**: Required, must be a valid email format.
+- **Phone**: Required, must be numeric.
+- **Photo**: Required, must be JPEG/PNG, max 5MB.
+
+### Database Setup
+This project uses SQLite (local file database). No external database server is required. The database file `database.db` is created automatically on first run.
